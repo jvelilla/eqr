@@ -1,6 +1,6 @@
 # Eiffel QR Code Generator (eqr)
 
-A pure Eiffel port and implementation of the high-quality QR Code generator library, based on Nayuki's standard QR Code generator and conforming to the formal specifications in [spec.md](.\spec.md).
+A pure Eiffel port and implementation of the high-quality QR Code generator library, based on Nayuki's standard QR Code generator and conforming to the formal specifications in [spec.md](spec.md).
 
 This library provides full support for generating robust, standard-compliant QR codes (Versions 1 to 40) directly in Eiffel, complete with Design-by-Contract (DbC) assertions, full void safety, and zero external binary dependencies.
 
