@@ -1,0 +1,14 @@
+# Eiffel compilation outputs
+EIFGENs/
+*.melted
+*.epr
+
+# Eiffel Studio project files
+*.swp
+*.~*
+*.bak
+
+
+*.log
+*.svg
+*.exe
